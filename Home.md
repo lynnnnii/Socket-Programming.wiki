@@ -28,6 +28,7 @@
 **요청 예시:**
 ```text
 ADD 10 20
+'```'
 
 ### 2-2. 서버 -> client(Response)
 * **형식:** `STATUS_CODE RESULT\n`
