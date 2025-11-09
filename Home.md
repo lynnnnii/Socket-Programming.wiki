@@ -27,4 +27,9 @@
 
 **요청 예시:**
 ```text
-ADD 10 20```
+ADD 10 20
+
+### 2-2. 서버 -> client(Response)
+* **형식:** `STATUS_CODE RESULT\n`
+* **`STATUS_CODE RESULT`**: 응답의 의미를 나타내는 3자리 숫자 코드(HTTP 200,404와 동일)
+* 상태 코드 정의
